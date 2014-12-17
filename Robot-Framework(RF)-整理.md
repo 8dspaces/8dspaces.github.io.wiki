@@ -54,3 +54,10 @@ RF关键字一般分为`测试库关键字`和`用户关键字`
 + `用户关键字`  来自于 Resource
 
 **关键字是可组合的**
+
+## RF文件
+
++ Settings
++ Variables
++ Test Cases
++ Keywords
