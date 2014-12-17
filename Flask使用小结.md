@@ -1,8 +1,5 @@
 #  Flask使用小结 
 
-    </section>
-    <section id="content">
-
 ![flask](/imgs/python/flask.png)
 
 flask 使用的一些整理
