@@ -64,21 +64,21 @@ RF关键字一般分为`测试库关键字`和`用户关键字`
 
 ## Data-Driven Tests
 
-*** Settings ***
-Test Template       Invalid Login
+    *** Settings ***
+    Test Template       Invalid Login
+    
+    *** Test Cases ***  USERNAME            PASSWORD
+    Invalid Username    invalid             ${VALID PASSWORD}
+    Invalid Password    ${VALID USERNAME}   invalid
+    Invalid Both        invalid             invalid
+    Empty Username      ${EMPTY}            ${VALID PASSWORD}
+    Empty Password      ${VALID USERNAME}   ${EMPTY}
+    Empty Both          ${EMPTY}            ${EMPTY}
 
-*** Test Cases ***  USERNAME            PASSWORD
-Invalid Username    invalid             ${VALID PASSWORD}
-Invalid Password    ${VALID USERNAME}   invalid
-Invalid Both        invalid             invalid
-Empty Username      ${EMPTY}            ${VALID PASSWORD}
-Empty Password      ${VALID USERNAME}   ${EMPTY}
-Empty Both          ${EMPTY}            ${EMPTY}
-
-*** Keywords ***
-Invalid Login
-  [Arguments]   ${username}   ${password}
-  Input Username    ${username}
-  Input Password    ${password}
-  Submit Credentials
-  Error Page Should Be Open
+    *** Keywords ***
+    Invalid Login
+    [Arguments]   ${username}   ${password}
+    Input Username    ${username}
+    Input Password    ${password}
+    Submit Credentials
+    Error Page Should Be Open
