@@ -92,3 +92,16 @@ browser_action代表扩展图标段显示，它会定义图标地址、标题（
         <label class="off"></label><span class="taskTitle">已完成任务</span>
     </div>
     </div>
+
+这样我们文件就已经建立完成，文件列表如下：
+![](http://pic002.cnblogs.com/images/2011/52253/2011033123040614.png)  
+
+现在就可以先尝试把它打包装到自己的Chrome里。
+
+首先打开Chrome-工具-扩展程序，展开开发人员模式，打到“打包扩展程序”按钮：
+点击“打包扩展程序…”，弹出打包选择文件窗口，在扩展程序根目标中找到我们建立的文件夹，私有密码文件第一次不用选择：
+点击确定，它会在根文件夹同一级生成MyTaskList.crx和MyTaskList.pem，MyTaskList.pem是程序签名文件，在新版本的开发中还需要这个文件，不要删除它。把MyTaskList.crx拖进Chrome窗体内，就会把这个应用MyTaskList安装在Chrome里。
+
+
+## 为html添加行为
+
