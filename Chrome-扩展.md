@@ -405,3 +405,8 @@ task1表示key项，后台的JSON表示value项。意义很简单明了，其中
 ![](http://pic002.cnblogs.com/images/2011/52253/2011040411393048.gif)
 
 当然它现在的功能还不够强大，我们还可以对它进行继续扩展，比如**任务排序、任务分组、网络存储、定时提醒**等。
+
+
+## 更多参考
+
+[Overview - Google Chrome](https://developer.chrome.com/extensions/overview)
