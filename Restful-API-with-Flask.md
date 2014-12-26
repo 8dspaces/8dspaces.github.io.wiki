@@ -3,6 +3,7 @@
 
 + [Designing a RESTful API with Python and Flask](http://blog.miguelgrinberg.com/post/designing-a-restful-api-with-python-and-flask)  
 + [使用python的Flask实现一个RESTful API服务器端(翻译)](http://www.cnblogs.com/vovlie/p/4178077.html)    
++ [用Flask搭建你自己的Restful API](http://feipyang.github.io/blog/2014/12/03/yong-flaskda-jian-ni-zi-ji-de-restful-api/)
 
 ## 基本功能（实现GET/POST/PUT/DELETE)
 
