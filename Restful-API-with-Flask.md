@@ -2,8 +2,8 @@
 
 
 
-[Designing a RESTful API with Python and Flask](http://blog.miguelgrinberg.com/post/designing-a-restful-api-with-python-and-flask)
-[使用python的Flask实现一个RESTful API服务器端(翻译)](http://www.cnblogs.com/linchao/archive/2012/12/15/2819812.html)
++ [Designing a RESTful API with Python and Flask](http://blog.miguelgrinberg.com/post/designing-a-restful-api-with-python-and-flask)  
++ [使用python的Flask实现一个RESTful API服务器端(翻译)](http://www.cnblogs.com/linchao/archive/2012/12/15/2819812.html)
 
 
     ## file restapp.py
