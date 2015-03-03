@@ -19,6 +19,42 @@ Bower会在用户主目录下创建一个.bower的文件夹，**这个文件夹�
 `$ npm install -g bower`
 这行命令是Bower的全局安装，-g 操作表示全局。
 
+##开始使用Bower
+
+安装完bower之后就可以使用所有的bower命令了。可以键入help 命令来查看bower可以完成那些操作，如下：
+
+	$ bower help
+	Usage:
+
+		bower <command> [<args>] [<options>]
+
+	Commands:
+
+		cache                   Manage bower cache
+		help                    Display help information about Bower
+		home                    Opens a package homepage into your favorite browser
+		info                    Info of a particular package
+		init                    Interactively create a bower.json file
+		install                 Install a package locally
+		link                    Symlink a package folder
+		list                    List local packages
+		lookup                  Look up a package URL by name
+		prune                   Removes local extraneous packages
+		register                Register a package
+		search                  Search for a package by name
+		update                  Update a local package
+		uninstall               Remove a local package
+
+	Options:
+
+		-f, --force             Makes various commands more forceful
+		-j, --json              Output consumable JSON
+		-l, --log-level         What level of logs to report
+		-o, --offline           Do not hit the network
+		-q, --quiet             Only output important information
+		-s, --silent            Do not output anything, besides errors
+		-V, --verbose           Makes output more verbose
+		--allow-root            Allows running commands as root
 
 ##包的安装
 
@@ -242,4 +278,3 @@ bower.json文件的使用可以让包的安装更容易，你可以在应用程�
 	}
 
 这就是今天的学习，希望能让你对bower有个足够的了解，最好可以自己尝试一下。
-
