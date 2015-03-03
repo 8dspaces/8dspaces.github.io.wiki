@@ -20,7 +20,7 @@ Bower会在用户主目录下创建一个.bower的文件夹，**这个文件夹�
 这行命令是Bower的全局安装，-g 操作表示全局。
 
 
-包的安装
+##包的安装
 
 Bower是一个软件包管理器，所以你可以在应用程序中用它来安装新的软件包。举例来看一下来如何使用Bower安装JQuery，在你想要安装该包的地方创建一个新的文件夹，键入如下命令：
 
@@ -43,7 +43,7 @@ $ bower install jquery
     
     1 directory, 10 files
 
-包的使用
+##包的使用
 
 现在就可以在应用程序中使用jQuery包了，在jQuery里创建一个简单的html5文件：
 
@@ -69,3 +69,177 @@ $ bower install jquery
 	</script>
 	</body>
 	</html>
+
+正如你所看到的，你刚刚引用jquery.min.js文件，现阶段完成。
+
+##所有包的列表
+
+如果你想找出所有安装在应用程序中的包，可以使用list命令：
+
+	$ bower list
+	bower check-new     Checking for new versions of the project dependencies..
+	blog /Users/shekhargulati/day1/blog
+	└── jquery#2.0.3 extraneous
+
+##包的搜索
+
+假如你想在你的应用程序中使用twitter的bootstrap框架，但你不确定包的名字，这时你可以使用search 命令：
+
+	$ bower search bootstrap
+	Search results:
+
+		bootstrap git://github.com/twbs/bootstrap.git
+		angular-bootstrap git://github.com/angular-ui/bootstrap-bower.git
+		sass-bootstrap git://github.com/jlong/sass-twitter-bootstrap.git
+
+##包的信息
+
+如果你想看到关于特定的包的信息，可以使用info 命令来查看该包的所有信息：
+
+	$ bower info bootstrap
+	bower bootstrap#*           not-cached git://github.com/twbs/bootstrap.git#*
+	bower bootstrap#*              resolve git://github.com/twbs/bootstrap.git#*
+	bower bootstrap#*             download https://github.com/twbs/bootstrap/archive/v3.0.0.tar.gz
+	bower bootstrap#*              extract archive.tar.gz
+	bower bootstrap#*             resolved git://github.com/twbs/bootstrap.git#3.0.0
+
+	{
+	  name: 'bootstrap',
+	  version: '3.0.0',
+	  main: [
+		'./dist/js/bootstrap.js',
+		'./dist/css/bootstrap.css'
+	  ],
+	  ignore: [
+		'**/.*'
+	  ],
+	  dependencies: {
+		jquery: '>= 1.9.0'
+	  },
+	  homepage: 'https://github.com/twbs/bootstrap'
+	}
+
+	Available versions:
+	  - 3.0.0
+	  - 3.0.0-rc1
+	  - 3.0.0-rc.2
+	  - 2.3.2
+	.....
+
+如果你想得到单个包的信息，也可以使用info 命令：
+
+	$ bower info bootstrap#3.0.0
+	bower bootstrap#3.0.0           cached git://github.com/twbs/bootstrap.git#3.0.0
+	bower bootstrap#3.0.0         validate 3.0.0 against git://github.com/twbs/bootstrap.git#3.0.0
+
+	{
+	  name: 'bootstrap',
+	  version: '3.0.0',
+	  main: [
+		'./dist/js/bootstrap.js',
+		'./dist/css/bootstrap.css'
+	  ],
+	  ignore: [
+		'**/.*'
+	  ],
+	  dependencies: {
+		jquery: '>= 1.9.0'
+	  },
+	  homepage: 'https://github.com/twbs/bootstrap'
+	}
+
+##包的卸载
+
+卸载包可以使用uninstall 命令：
+
+	$ bower uninstall jquery
+	
+##bower.json文件的使用
+
+bower.json文件的使用可以让包的安装更容易，你可以在应用程序的根目录下创建一个名为“bower.json”的文件，并定义它的依赖关系。使用bower init 命令来创建bower.json文件：
+
+	$ bower init
+	[?] name: blog
+	[?] version: 0.0.1
+	[?] description:
+	[?] main file:
+	[?] keywords:
+	[?] authors: Shekhar Gulati <shekhargulati84@gmail.com>
+	[?] license: MIT
+	[?] homepage:
+	[?] set currently installed components as dependencies? Yes
+	[?] add commonly ignored files to ignore list? Yes
+	[?] would you like to mark this package as private which prevents it from being accidentally published to the registry? No
+
+	{
+	  name: 'blog',
+	  version: '0.0.1',
+	  authors: [
+		'Shekhar Gulati <shekhargulati84@gmail.com>'
+	  ],
+	  license: 'MIT',
+	  ignore: [
+		'**/.*',
+		'node_modules',
+		'bower_components',
+		'test',
+		'tests'
+	  ],
+	  dependencies: {
+		jquery: '~2.0.3'
+	  }
+	}
+
+	[?] Looks good? Yes
+
+可以查看该文件：
+
+	{
+	  "name": "blog",
+	  "version": "0.0.1",
+	  "authors": [
+		"Shekhar Gulati <shekhargulati84@gmail.com>"
+	  ],
+	  "license": "MIT",
+	  "ignore": [
+		"**/.*",
+		"node_modules",
+		"bower_components",
+		"test",
+		"tests"
+	  ],
+	  "dependencies": {
+		"jquery": "~2.0.3"
+	  }
+	}
+	
+注意看，它已经加入了jQuery依赖关系。
+
+现在假设也想用twitter bootstrap，我们可以用下面的命令安装twitter bootstrap并更新bower.json文件：
+
+	$ bower install bootstrap --save
+	
+它会自动安装最新版本的bootstrap并更新bower.json文件：
+
+	{
+	  "name": "blog",
+	  "version": "0.0.1",
+	  "authors": [
+		"Shekhar Gulati <shekhargulati84@gmail.com>"
+	  ],
+	  "license": "MIT",
+	  "ignore": [
+		"**/.*",
+		"node_modules",
+		"bower_components",
+		"test",
+		"tests"
+	  ],
+	  "dependencies": {
+		"jquery": "~2.0.3",
+		"bootstrap": "~3.0.0"
+	  }
+	}
+
+这就是今天的学习，希望能让你对bower有个足够的了解，最好可以自己尝试一下。
+
