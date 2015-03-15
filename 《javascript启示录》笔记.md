@@ -15,6 +15,19 @@
   
   String, Number, Boolean当做构造函数来使用时，typeof 结果是object 
   typeof testfun //function 
+
++ instanceof 
+  instanceof 只适用于构造函数创建返回的复杂对象和实例
+  'foo' instanceof String //返回false
+
++ 删除属性
+  只有delete一种方式 `var foo = {'bar': 'bar'}; delete foo.bar;`
+  将属性设置为undefined或null只能改变属性的值，而不会删除
++ 属性的查找 (继承与属性查找）
+  会查找原型链
+  所有对象实例都有一个属性，即秘密链接（也称为 __proto__ )至创建实例的构造函数。
+
++ 使用hasOwnProperty验证对象属性不是来自原型链
   typeof regObj  //function 
 
 + constructor 
