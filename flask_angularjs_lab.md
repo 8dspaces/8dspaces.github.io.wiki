@@ -16,11 +16,11 @@
 
 **angular-flask**
 
-`npm install -g generator-angular-flask`  - A Yeoman generator for AngularJS and Flask.
-`yo angular-flask` yeoman generate angular-flask app
++ `npm install -g generator-angular-flask`  - A Yeoman generator for AngularJS and Flask.
++ `yo angular-flask` yeoman generate angular-flask app
 
-`grunt build`
-`grunt test`
-`grunt serve`
++ `grunt build`
++ `grunt test`
++ `grunt serve`
 
 
