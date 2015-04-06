@@ -1,4 +1,4 @@
-
+[Saturday morning hack: a little note-taking app with Flask](http://charlesleifer.com/blog/saturday-morning-hack-a-little-note-taking-app-with-flask/) 
 
 + `mkdir notes`  创建文件夹，项目所有文件将保存在这个文件夹下
 + `cd notes`
